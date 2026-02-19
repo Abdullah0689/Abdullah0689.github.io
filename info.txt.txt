@@ -1,0 +1,97 @@
+===============================
+        ABDULLAH PORTFOLIO
+===============================
+
+Name: Muhammad Abdullah
+Title: Computer Science Student | Future Software Engineer
+Location: Pakistan
+Email: abdullah@email.com
+Phone: +92-XXX-XXXXXXX
+
+--------------------------------
+ABOUT ME
+--------------------------------
+I am a passionate Computer Science student with strong interest in 
+Web Development, Artificial Intelligence, and Software Engineering. 
+I enjoy building clean, responsive, and user-friendly websites. 
+My goal is to become a professional full-stack developer and 
+contribute to innovative technology solutions.
+
+--------------------------------
+SKILLS
+--------------------------------
+• HTML5
+• CSS3
+• JavaScript
+• C++
+• Python
+• Data Structures & Algorithms
+• Database Basics (MySQL)
+• Git & GitHub
+• Problem Solving
+
+--------------------------------
+SERVICES
+--------------------------------
+• Static Website Development
+• Portfolio Website Design
+• Landing Page Creation
+• Basic SEO Optimization
+• Website File Organization
+
+--------------------------------
+PROJECTS
+--------------------------------
+1. Personal Portfolio Website
+   - Designed using HTML & CSS
+   - Responsive layout
+   - Clean UI design
+
+2. Linked List Implementation in C++
+   - Created singly linked list
+   - Implemented sorting and searching
+   - Explained with step-by-step logic
+
+3. AI Health Predictor (Mini Project)
+   - Used machine learning basics
+   - Simple health issue prediction model
+
+--------------------------------
+EDUCATION
+--------------------------------
+BS Computer Science
+University Level Student
+2023 - Present
+
+--------------------------------
+EXPERIENCE
+--------------------------------
+• Created multiple academic projects
+• Practiced Data Structures implementation
+• Built sample websites for practice
+• Learning CLI tools like Gemini CLI
+
+--------------------------------
+TESTIMONIAL
+--------------------------------
+"Abdullah is a dedicated student who focuses on learning 
+and continuously improving his technical skills."
+
+--------------------------------
+HOBBIES
+--------------------------------
+• Coding
+• Learning new technologies
+• Reading about AI
+• Problem solving
+
+--------------------------------
+CONTACT MESSAGE
+--------------------------------
+Feel free to contact me for collaboration, projects, 
+or learning opportunities. I am always open to 
+improving and working on innovative ideas.
+
+===============================
+THANK YOU FOR VISITING
+===============================
